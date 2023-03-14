@@ -27,5 +27,5 @@
 * Размещение, редактирование и удаление комментариев/отзывов к любым объявлениям
 
 
-[Здесь вы можете увидеть видеообзор работы приложения](https://file.notion.so/f/s/3366c84d-8e90-479a-b622-4f722fcd5dc2/demo.mp4?id=be91678d-3c3b-4d5a-b493-edbb16bc324d&table=block&spaceId=0771f0bb-b4cb-4a14-bc05-94cbd33fc70d&expirationTimestamp=1678616282855&signature=5_dKCSBgiOYY1oTAHyOTin1U46EpE10FJ-XFn5nOvN4)
+[Здесь вы можете увидеть видеообзор работы приложения](https://disk.yandex.ru/i/zGLkXMUG6m4mKA)
 
